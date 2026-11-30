@@ -1,0 +1,27 @@
+schema = 1
+
+[[upstream]]
+id = "mathlib"
+url = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+toolchain = "leanprover/lean4:v4.33.1"
+modulePrefixes = ["Mathlib"]
+profile = "profiles/mathlib"
+
+[[upstream]]
+id = "vcvio"
+url = "https://github.com/Verified-zkEVM/VCVio"
+rev = "621d01149403647811ed7b4a46998c15570e4650"
+modulePrefixes = ["VCVio"]
+
+[[upstream]]
+id = "arklib"
+url = "https://github.com/Verified-zkEVM/ArkLib"
+rev = "68412890fe7598ce98b2331605055f81c7a2f65d"
+modulePrefixes = ["ArkLib"]
+
+[[upstream]]
+id = "symbolic-cryptography"
+url = "https://github.com/ravst/SymbolicCryptographyLean"
+rev = "607cf34d3c85268c8ed2e923424078fce138399d"
+modulePrefixes = ["SymbolicGarbledCircuitsInLean"]

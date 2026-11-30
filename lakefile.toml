@@ -1,0 +1,6 @@
+name = "cryptolib"
+version = "0.1.0"
+defaultTargets = ["CryptoLib", "CryptoLib.Demo"]
+
+[[lean_lib]]
+name = "CryptoLib"
